@@ -1,0 +1,31 @@
+{
+  "name": "Himalayan Pain Conclave 2027",
+  "short_name": "HPC 2027",
+  "description": "Himalayan Pain Conclave 2027 \u2014 Official Conference, QR/Barcode Scanner & Role-Based Admin OS (HIMS, SRHU Dehradun).",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07112B",
+  "theme_color": "#07112B",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
