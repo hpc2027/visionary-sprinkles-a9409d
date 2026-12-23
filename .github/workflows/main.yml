@@ -1,0 +1,10 @@
+name: Master Database Update
+on:
+repository_dispatch:
+types: [master-database-edited]
+jobs:
+deploy:
+runs-on: ubuntu-latest
+steps:
+- name: Log update
+run: echo "Database edited by {{ github.event.client_payload.edited_by }}"
